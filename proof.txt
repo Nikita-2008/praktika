@@ -1,0 +1,11 @@
+=== pwd ===
+/workspaces/praktika
+=== whoami ===
+codespace
+=== ls -l ===
+total 12
+-rw-rw-rw-  1 codespace root        17 Dec  2 05:44 README.md
+-rw-rw-rw-  1 codespace codespace   72 Dec  2 05:57 proof.txt
+drwxrwxrwx+ 3 codespace codespace 4096 Dec  2 05:46 variants
+=== git log ===
+b106c10 S1-01: add variant 2.3 README (LT-23)
